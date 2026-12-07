@@ -51,6 +51,22 @@
 | Changer décor, tenue ou produit en gardant la performance | AI Influencer, Swap scene | Kling O3 edit, Happy Wan edit, Aleph | V2 |
 | Retouche de peau, portrait studio | Skin Enhancer, Headshot | Recettes et upscale | V2 |
 
+### 2 bis. Avatar de soi-même (à partir de vraies photos)
+
+> Uniquement avec **tes propres photos**, ou celles de personnes qui ont donné leur accord.
+
+| Fonction | Équivalent Higgsfield | Méthode envisagée | Étape |
+|---|---|---|---|
+| **Import de photos** (10 à 20, plusieurs angles, expressions, éclairages) avec contrôle qualité : netteté, visage visible, variété | Soul ID Character | Vérification automatique + conseils | V1 |
+| **Avatar par références** : l'avatar est généré à partir de 3 à 10 photos de référence à chaque fois, sans entraînement | Soul ID (rapide) | Nano Banana Pro / 2.1, Seedream 5.5, Kling Image (références multiples) | V1 |
+| **Avatar entraîné** (LoRA) : un modèle personnel entraîné sur tes photos, pour une ressemblance maximale et constante | Soul ID Character | Entraînement FLUX.2 ou FLUX 3 sur fal.ai (quelques minutes, coût unique) | V1 |
+| Comparaison des deux méthodes sur un même prompt, pour garder la meilleure | — | — | V1 |
+| **Ta voix** : clonage à partir d'un enregistrement de 30 s à quelques minutes | Voice clone | ElevenLabs, MiniMax voice clone, Qwen TTS clone (fal) | V1 |
+| **Avatar qui parle** avec ta voix et ton visage (face caméra, UGC) | Intone, Lipsync Studio | Photo de l'avatar + voix clonée → OmniHuman, Kling Avatar, sync.so | V1 |
+| Avatar qui reproduit un mouvement ou une danse | Genjutsu | Kling Motion Control, Wan Animate Move | V1 |
+| Te remplacer dans une vidéo existante | Isekai, Recast | Wan Animate Replace (kie) | V2 |
+| Utiliser ton avatar dans les pubs produit et les contenus réseaux (élément `@moi`) | My elements | Élément personnage réutilisable | V1 |
+
 ## 3. Contenus pour les réseaux
 
 | Fonction | Équivalent Higgsfield | Modèles envisagés | Étape |
