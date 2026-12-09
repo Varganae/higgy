@@ -83,6 +83,38 @@
 | Montage simple : timeline, coupes, retouche d'un plan, export | Editing Room | ffmpeg en local + modèles | V3 |
 | ➕ **Sous-titres automatiques** (pas chez Higgsfield) | — | Whisper (fal) + incrustation via ffmpeg | V2 |
 
+## 4. Face swap et retouche de vidéos existantes
+
+> Équivalents Higgsfield : Face Swap, Video Face Swap, Character Swap 2.0, Recast, Isekai, Editing Room, Edit Video.
+> **Règle** (la même que Higgsfield) : uniquement des visages qui t'appartiennent ou dont la personne a donné son accord. Pas de personnalités publiques ni de personnes qui n'ont pas consenti.
+
+### 4.1 Face swap
+
+| Fonction | Méthode envisagée | Étape |
+|---|---|---|
+| **Face swap photo** : mettre ton visage (ou celui d'un avatar) sur une photo | Édition par références : Nano Banana Pro / 2.1, Seedream 5.5, FLUX Kontext, avec la photo cible et 1 à 3 photos du visage | V1 |
+| **Character swap photo** : remplacer toute la personne (visage, corps, tenue) | Mêmes modèles, avec la fiche personnage | V1 |
+| **Face swap vidéo** : changer le visage dans une vidéo en gardant le mouvement, l'expression et le son | Wan Animate Replace (kie.ai), PixVerse Swap (fal.ai), Kling O3 *reference video-to-video* (fal.ai) | V1 |
+| **Remplacer la personne entière** dans une vidéo (Recast, Isekai) | Wan Animate Replace (kie.ai), Kling O3 / 4.0 edit, Runway Aleph (kie.ai) | V1 |
+| Amélioration du visage après le swap | `fal-ai/image-editing/face-enhancement`, upscale | V1 |
+
+### 4.2 Modifier une vidéo existante
+
+| Fonction | Modèles envisagés | Étape |
+|---|---|---|
+| **Modifier par prompt** (« change la veste en rouge », « mets-le dans un désert ») | Kling 4.0 / O3 *video edit*, Runway Aleph, Wan 2.7 edit, Happy Wan edit, FLUX 3 edit-video, Grok video edit, Gemini Omni edit | V1 |
+| **Ajouter un élément ou un objet** (produit, logo, accessoire) | MiniMax H3 Max *insert-video*, Kling O3 *reference video-to-video* (avec image de l'objet), Aleph | V1 |
+| **Ajouter un avatar ou un personnage** dans une scène existante | Kling O3 / 4.0 reference video-to-video, MiniMax H3 insert, Aleph | V2 |
+| **Remplacer un objet** (ton produit à la place d'un autre) | Kling O3 edit avec référence, Aleph | V1 |
+| **Supprimer un élément** (objet, personne, texte, logo) | `fal-ai/void-video-inpainting`, LTX 2.3 inpaint | V2 |
+| **Changer le décor ou le lieu** | Kling edit, Aleph, détourage vidéo + nouveau fond | V1 |
+| **Changer le style** (anime, pâte à modeler, film…) | Kling edit, Wan 2.7 edit, LTX video-to-video | V2 |
+| **Relight** (heure du jour, lumière, ambiance) | MiniMax H3 Max relight, Aleph | V2 |
+| **Nouvel angle / mouvement de caméra** sur un plan existant | Aleph, Kling O3 reference | V2 |
+| **Zone ciblée au pinceau** (seule la zone peinte change) | Masque + inpainting vidéo (LTX, Void) | V2 |
+| **Avatar qui parle** inséré dans une vidéo (doublage, nouvelle phrase) | sync.so lipsync v3, HeyGen Avatar 6 ref video-to-video | V2 |
+| **Limites à connaître** | Les éditions vidéo par IA marchent sur des clips de **5 à 30 s** selon le modèle. Une vidéo plus longue est découpée en plans, retouchée plan par plan puis réassemblée (comme l'Editing Room de Higgsfield). | — |
+
 ---
 
 ## Écarté (hors usages)
